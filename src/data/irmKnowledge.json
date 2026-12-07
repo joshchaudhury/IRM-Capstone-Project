@@ -1,0 +1,1381 @@
+{
+  "source": "https://bitdegree.ca/index.php?Program=IRM",
+  "scrapedAt": "2026-12-07T01:36:20.716Z",
+  "disclaimer": "This resource is provided as a convenience. The Undergraduate Calendar is the University’s official statement and the public class schedule in Carleton Central has the most up to date information.",
+  "links": {
+    "schedule": {
+      "1": "https://bitdegree.ca/index.php?Program=IRM&Section=Schedule&Page=Year1",
+      "2": "https://bitdegree.ca/index.php?Program=IRM&Section=Schedule&Page=Year2",
+      "3": "https://bitdegree.ca/index.php?Program=IRM&Section=Schedule&Page=Year3",
+      "4": "https://bitdegree.ca/index.php?Program=IRM&Section=Schedule&Page=Year4"
+    },
+    "courseList": "https://bitdegree.ca/index.php?Program=IRM&Section=Courses&Page=List",
+    "progression": "https://bitdegree.ca/index.php?Program=IRM&Section=Courses&Page=Progression",
+    "progressionPdf": "https://bitdegree.ca/pdf/IRM_Progression_Current.pdf",
+    "contact": "https://bitdegree.ca/index.php?Program=BIT&Section=Contact"
+  },
+  "chunks": [
+    {
+      "id": "overview-0",
+      "section": "Overview",
+      "sectionId": "overview",
+      "heading": "Overview",
+      "url": "https://bitdegree.ca/index.php?Program=IRM",
+      "text": "Bachelor of Information Technology Degree & Library and Information Technician Diploma\nSchool of Information Technology (Carleton) and School of Wellness, Public Safety and Community Studies (Algonquin College)\nDuration: 4 Years (5 Years with co-op option)"
+    },
+    {
+      "id": "overview-1",
+      "section": "Overview",
+      "sectionId": "overview",
+      "heading": "The IRM program at a glance",
+      "url": "https://bitdegree.ca/index.php?Program=IRM",
+      "text": "• One program covering everything in the organisation and presentation of digital data\n• Designed to different aspects of indexing, organisation, cataloguing, analysis and presentation of digitally stored data\n• A unique partnership between Carleton University and Algonquin College integrates from day-one\n• Practical and Theoretical mix of classes gets you job ready, while training you for a career\n• Graduate with Bachelor's Degree & an Advanced Diploma\n• Program directly integrates a minor and French language components\n• Students graduate with both a Major degree in IRM and a Minor degree of their choice\n• State-of-the-Art labs, with the latest industry-standard software and equipment (available 24/7)\n• Cooperative Education available at a large range of data-heavy companies across Canada"
+    },
+    {
+      "id": "overview-2",
+      "section": "Overview",
+      "sectionId": "overview",
+      "heading": "This program is for you if…",
+      "url": "https://bitdegree.ca/index.php?Program=IRM",
+      "text": "• You enjoy mathematics of data management\n• You enjoy programming of various kinds\n• You are looking for a solid and rewarding career\n• You enjoy making web content and are interested in back-end servers\n• You are interested in e-commerce type applications\n• You are looking to expand your language skills\n• You want to graduate with a minor"
+    },
+    {
+      "id": "details-0",
+      "section": "Program Details",
+      "sectionId": "details",
+      "heading": "The IRM program is designed to meet the needs of a changing information economy.",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Details",
+      "text": "Organizations create and use an unprecedented amount of digital data, which has fundamentally changed the ways in which we work, communicate and provide services. Advances in information technology have created increased demand from employers for graduates with expanded technology skills to manage digital data and convert it into useful information.\nThe IRM program is a unique 4-year program that enables students to graduate with both a Bachelor of Information Technology degree and a Library and Information Technician diploma. The blended University and College program combines a strong theoretical education with practical experience. The flexible structure of the program also enables students to incorporate a minor of their choice to develop a subject area speciality.\nThe IRM program provides the opportunity to learn about information systems in both the classroom and the real world.\nThis skill set includes a broad understanding of information management, as well as specific capabilities in managing digital resources such as web development, database development and data analytics. This provides an important context as education in the library and information technology field moves beyond the traditional library setting, towards electronic and social media, to encompass a wide range of occupations in both the private and public sectors.\nThese developments have prompted Carleton University and Algonquin College to develop a new program to meet the needs of a changing information economy. The IRM program provides the opportunity to learn about information systems in both the classroom and the real world."
+    },
+    {
+      "id": "details-1",
+      "section": "Program Details",
+      "sectionId": "details",
+      "heading": "Bridge for LIT Diploma Students",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Details",
+      "text": "A bridge program has been designed for students who already have an LIT diploma to reduce the time to obtain the BIT degree. More information is available upon request from the IRM Coordinator"
+    },
+    {
+      "id": "details-2",
+      "section": "Program Details",
+      "sectionId": "details",
+      "heading": "Co-Operative Education",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Details",
+      "text": "A flexible co-operative education option will be available to IRM students. The co-op option enables students to gain up to five terms of work experience related to the field of information technology and information resource management. Co-op employment can be in government agencies, libraries, or the private sector."
+    },
+    {
+      "id": "details-3",
+      "section": "Program Details",
+      "sectionId": "details",
+      "heading": "Future Opportunities",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Details",
+      "text": "Graduates will have both a degree and a diploma, opening the door to a broad range of career opportunities to manage digital resources and services; students will gain marketable skill set and a number of competitive advantages in the employment market including practical job-related experience gained through practicum and senior year projects."
+    },
+    {
+      "id": "details-4",
+      "section": "Program Details",
+      "sectionId": "details",
+      "heading": "Tuned into Industry",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Details",
+      "text": "Both institutions regularly consult with representatives from related industries in order to track changing trends in IT, Digital Resource Management, and Library Resources. This also helps you to build contacts for both co-op and future employment."
+    },
+    {
+      "id": "details-5",
+      "section": "Program Details",
+      "sectionId": "details",
+      "heading": "The Capital Advantage",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Details",
+      "text": "There are few better places in which to study and live than Ottawa, the nation’s capital. With more than 1,800 high-technology companies and a wide range of governmental departments, non-profit organizations and research institutions."
+    },
+    {
+      "id": "details-6",
+      "section": "Program Details",
+      "sectionId": "details",
+      "heading": "Laboratory Facilities",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Details",
+      "text": "An up-to-date computer lab specifically maintained for the program provides access to the latest technology in the field. The newly renovated and award-winning MacOdrum Library provides many state-of-the-art facilities including the Discovery Centre for Undergraduate Research and Student Engagement, which facilitates students realize their full potential through collaborative and interactive learning. The Library provides a designated space adjacent to the Discovery Centre for IRM students to research, collaborate and study."
+    },
+    {
+      "id": "details-7",
+      "section": "Program Details",
+      "sectionId": "details",
+      "heading": "Facility Highlights",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Details",
+      "text": "• Virtual Machine Datacentre\n• Practicuum Studies in full collaboration with MacOdrum Library\n• Discovery Centre for Digital Exploration\n• Computer laboratories equiped with latest analytics software"
+    },
+    {
+      "id": "details-8",
+      "section": "Program Details",
+      "sectionId": "details",
+      "heading": "How the Program Works",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Details",
+      "text": "Once registered in the IRM program, students are members of both Algonquin and Carleton. Both institutions offer the benefit of outstanding facilities, teaching staff, resources and expertise.\nNote: The program has been designed for full-time studies; to ensure the necessary student/teacher interaction, enrolment in the program is limited."
+    },
+    {
+      "id": "careers-0",
+      "section": "Careers",
+      "sectionId": "careers",
+      "heading": "Potential Careers",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Careers",
+      "text": "Graduates of the IRM program will have both a degree and a diploma, opening the door to a broad range of career opportunities to manage digital resources and services including:\n• Information management\n• Research data management\n• Research institutes\n• Libraries – public libraries, academic libraries, special libraries and school libraries\n• Web design\n• User interface design and construction\n• E-commerce\nGraduates of the program will have a marketable skillset and a number of competitive advantages in the employment market including:\n• Practical job related experience gained through practicum and senior year projects supervised by professionals and paraprofessionals working in a field related to information technology including Carleton’s MacOdrum Library\n• Focus on information management and the French requirement will mean that graduates are competitive for employment in the federal government\n• The School of Information Technology and the Library and Information Technician diploma program at Algonquin College regularly consult with representatives from employers to track current, future and emerging trends in information technology. The consultation process will keep the IRM program in step with the skills and competencies desired by employers"
+    },
+    {
+      "id": "admissions-0",
+      "section": "Admissions",
+      "sectionId": "admissions",
+      "heading": "Admissions Requirements",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Admissions",
+      "text": "To be eligible for admission to the first year of Information Resource Management (IRM), applicants must have an Ontario Secondary School Diploma (OSSD), or equivalent, with a minimum of six 4U or 4M courses, including the following courses:\n• 1 English credit\n• 1 Math credit †\n• 4 Additional credits\n† Either Advanced Functions [MHF4U], Calculus & Vectors [MCV4U], or Mathematics of Data Management [MDM4U]\nThese course codes correspond to the Ontario only, for other provinces or for international students please see Carleton's equivalents"
+    },
+    {
+      "id": "admissions-1",
+      "section": "Admissions",
+      "sectionId": "admissions",
+      "heading": "Admissions & Tuition Fees",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Admissions",
+      "text": "Admission into the programs, tuition fees, etcetera are handled by Carleton University. For further information on these topics and more please contact the admissions office."
+    },
+    {
+      "id": "admissions-2",
+      "section": "Admissions",
+      "sectionId": "admissions",
+      "heading": "Coop Option",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Admissions",
+      "text": "If you are planning to take the Cooperative education option (Coop), the entrance requirement is 70% and a CGPA of 8.0 (B) to continue on the Coop program; however you can register for coop after you have started in the program"
+    },
+    {
+      "id": "courses-0",
+      "section": "Course List",
+      "sectionId": "courses",
+      "heading": "Course List for IRM",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Courses&Page=List",
+      "text": "Please note that this resource is provided as a convenience and while every effort has been made to ensure that it is up-to-date, the Undergraduate Calendar is the University’s official statement and the public class schedule in Carleton Central has the most up to date information. It is the student’s responsibility to ensure that courses chosen are appropriate to the program requirements."
+    },
+    {
+      "id": "outlines-0",
+      "section": "Course Outlines",
+      "sectionId": "outlines",
+      "heading": "Course Outlines",
+      "url": "https://bitdegree.ca/index.php?Program=IRM&Section=Courses&Page=Course%20Outlines",
+      "text": "To access the outlines webpage, you need to be a Carleton student and be on the Carleton network.\nTo be on the Carleton network, you must be on-campus, connected to a Carleton access point (e.g., CU-Wireless). If you have the access, you may also view the webpage off-campus, using the Carleton VPN. (You can learn more about the VPN here )\nAdditionally, you will be required to sign in using your MC1 Credentials.\nYou can access our past course outlines by pressing the button below."
+    },
+    {
+      "id": "contact-0",
+      "section": "Contact",
+      "sectionId": "contact",
+      "heading": "Contact",
+      "url": "https://bitdegree.ca/index.php?Program=BIT&Section=Contact",
+      "text": "For more information on any of the BIT degree programs, or any other information, contact:\n\nCarleton University:\nNote: Carleton handles all admissions and recruitment activities for all programs\n\nAdmissions Information:\nUndergraduate Recruitment Office\nCarleton University\n315 Robertson Hall\n1125 Colonel By Drive\nOttawa, ON, K1S 5B6\nHours: Mon - Fri, 8:30am to 4:30pm\nTel: (613) 520-3663\nToll-free in Canada: 1-888-354-4414\nTDD/TTY: (613) 520 4455\n\nSchool of Information Technology:\nCarleton University\nAzrieli Pavilion, Room 230\n1125 Colonel By Drive\nOttawa, Ontario, K1S 5B6\nHours: Mon - Fri, 8:30am to 4:30pm\nTel: (613) 520-5644\n\nAcademic Information:\n1385 Woodroffe Avenue\nOttawa, ON, K2G 1V8\nTel: (613) 727-0002 for General Inquiries\nToll-free in Canada: 1-800-565-GRAD\n\nCarleton University:\nIRM Program Coordinator: Masoud Barati\n\nAlgonquin College:\nIRM Program Coordinator: Helena Merriam"
+    }
+  ],
+  "programMap": [
+    {
+      "year": 1,
+      "term": "Fall",
+      "code": "IRM1003"
+    },
+    {
+      "year": 1,
+      "term": "Fall",
+      "code": "IRM1005"
+    },
+    {
+      "year": 1,
+      "term": "Fall",
+      "code": "IRM1007"
+    },
+    {
+      "year": 1,
+      "term": "Fall",
+      "code": "IRM1008"
+    },
+    {
+      "year": 1,
+      "term": "Fall",
+      "code": "MINOR"
+    },
+    {
+      "year": 1,
+      "term": "Winter",
+      "code": "BIT1400"
+    },
+    {
+      "year": 1,
+      "term": "Winter",
+      "code": "IRM1002"
+    },
+    {
+      "year": 1,
+      "term": "Winter",
+      "code": "IRM1004"
+    },
+    {
+      "year": 1,
+      "term": "Winter",
+      "code": "IRM1006"
+    },
+    {
+      "year": 1,
+      "term": "Winter",
+      "code": "MINOR"
+    },
+    {
+      "year": 2,
+      "term": "Fall",
+      "code": "BIT2008"
+    },
+    {
+      "year": 2,
+      "term": "Fall",
+      "code": "BIT2400"
+    },
+    {
+      "year": 2,
+      "term": "Fall",
+      "code": "FRENxxxx"
+    },
+    {
+      "year": 2,
+      "term": "Fall",
+      "code": "IRM2003"
+    },
+    {
+      "year": 2,
+      "term": "Fall",
+      "code": "IRM2005"
+    },
+    {
+      "year": 2,
+      "term": "Winter",
+      "code": "BIT2009"
+    },
+    {
+      "year": 2,
+      "term": "Winter",
+      "code": "FRENxxxx"
+    },
+    {
+      "year": 2,
+      "term": "Winter",
+      "code": "IRM2002"
+    },
+    {
+      "year": 2,
+      "term": "Winter",
+      "code": "IRM2004"
+    },
+    {
+      "year": 2,
+      "term": "Winter",
+      "code": "IRM2006"
+    },
+    {
+      "year": 3,
+      "term": "Fall",
+      "code": "CCDP3006"
+    },
+    {
+      "year": 3,
+      "term": "Fall",
+      "code": "IRM3003"
+    },
+    {
+      "year": 3,
+      "term": "Fall",
+      "code": "IRM3006"
+    },
+    {
+      "year": 3,
+      "term": "Fall",
+      "code": "IRM3008"
+    },
+    {
+      "year": 3,
+      "term": "Fall",
+      "code": "MINOR"
+    },
+    {
+      "year": 3,
+      "term": "Winter",
+      "code": "IRM3001"
+    },
+    {
+      "year": 3,
+      "term": "Winter",
+      "code": "IRM3004"
+    },
+    {
+      "year": 3,
+      "term": "Winter",
+      "code": "IRM3009"
+    },
+    {
+      "year": 3,
+      "term": "Winter",
+      "code": "MINOR"
+    },
+    {
+      "year": 3,
+      "term": "Winter",
+      "code": "MINOR2"
+    },
+    {
+      "year": 4,
+      "term": "Fall",
+      "code": "IRM4000"
+    },
+    {
+      "year": 4,
+      "term": "Fall",
+      "code": "IRM4005"
+    },
+    {
+      "year": 4,
+      "term": "Fall",
+      "code": "IRM4900"
+    },
+    {
+      "year": 4,
+      "term": "Fall",
+      "code": "MINOR"
+    },
+    {
+      "year": 4,
+      "term": "Fall",
+      "code": "MINOR2"
+    },
+    {
+      "year": 4,
+      "term": "Winter",
+      "code": "BIT2001"
+    },
+    {
+      "year": 4,
+      "term": "Winter",
+      "code": "IRM4001"
+    },
+    {
+      "year": 4,
+      "term": "Winter",
+      "code": "IRM4004"
+    },
+    {
+      "year": 4,
+      "term": "Winter",
+      "code": "IRM4900"
+    },
+    {
+      "year": 4,
+      "term": "Winter",
+      "code": "MINOR"
+    }
+  ],
+  "courses": [
+    {
+      "code": "IRM1003",
+      "title": "Collections Management",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Introduction to the principals of collections management including techniques and procedures for selecting, ordering and receiving library materials, accounting, collection development and automated acquisitions. Students also learn policies and procedures required for circulation, document delivery and interlibrary loans.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "restricted to students in the B.I.T. degree program",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM1003&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM1003A",
+              "day": "Tue",
+              "time": "08:00 - 10:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM1003A1",
+              "day": "Thu",
+              "time": "13:00 - 15:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM1003&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM1005",
+      "title": "Web Interface Development",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Combining graphics, text, audio and video to develop websites on an individual basis and in groups, using latest versions of HyperText Markup Language(HTML), Cascading Style Sheets (CSS), JavaScript and data interchange formats such as Extensible Markup Language(XML) and JavaScript Object Notation(JSON).",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "restricted to students in the B.I.T. degree program",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM1005&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM1005A",
+              "day": "Mon",
+              "time": "11:30 - 13:00"
+            },
+            {
+              "section": "IRM1005A",
+              "day": "Wed",
+              "time": "11:30 - 13:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM1005A1",
+              "day": "Mon",
+              "time": "14:30 - 16:30"
+            },
+            {
+              "section": "IRM1005A2",
+              "day": "Wed",
+              "time": "14:30 - 16:30"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM1005&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM1007",
+      "title": "Cataloguing",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "The catalogue is the main finding aid to the collection of the library. Students learn the basic principles and concepts of international standards used to describe library materials. In-class exercises, lectures and practical experience help students apply these cataloguing standards.",
+      "includes": "Experiential Learning Activity Precludes additional credit for IRM 1001 (no longer offered).",
+      "prerequisites": "restricted to students in the B.I.T. degree program",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM1007&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM1007A",
+              "day": "Thu",
+              "time": "08:00 - 10:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM1007A1",
+              "day": "Thu",
+              "time": "10:00 - 12:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM1007&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM1008",
+      "title": "Introduction to Information Resource Management",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Students develop understanding of the concepts of information retrieval, creation, evaluation,organization and client service. Knowledge of legal and ethical implications of information and current trends in the field is studied. Through in-class lectures and hands-on activities, students gain an overview of the field. Precludes additional credit for IRM 1000 (no longer offered).",
+      "includes": null,
+      "prerequisites": "restricted to students in the B.I.T. degree program",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM1008&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM1008A",
+              "day": "Tue",
+              "time": "11:00 - 14:00"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM1008&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "MINOR",
+      "title": "IRM Minor",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Course to be used towards fulfillment of minor. IRM students are required to incorporate a minor of their choice as part of their program. It is advised that students declare their minor and consult the Undergraduate Calendar and the Department offering the minor for registration in the appropriate courses.",
+      "includes": null,
+      "prerequisites": null,
+      "url": "https://bitdegree.ca/showCourse.php?ID=MINOR&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=MINOR&Program=IRM&Term=Fall"
+        },
+        {
+          "term": "Winter",
+          "lectures": [],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=MINOR&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "BIT1400",
+      "title": "Intro to Programming and Problem Solving",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Introduction to basic concepts of procedural programming and algorithm design in C. Topics include: basic variables, functions, operators, program control with iteration and conditionals, I/O operations, text and file processing, structures, arrays, pointers, debugging, algorithmic thinking and pseudocode, computer architecture, operating systems, and libraries.",
+      "includes": "Experiential Learning Activity Precludes additional credit for COMP 1005, COMP 1405, ITEC 1400, ITEC 1401.",
+      "prerequisites": "restricted to students in the B.I.T. degree program",
+      "url": "https://bitdegree.ca/showCourse.php?ID=BIT1400&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "BIT1400A",
+              "day": "Mon",
+              "time": "11:30 - 13:00"
+            },
+            {
+              "section": "BIT1400A",
+              "day": "Wed",
+              "time": "11:30 - 13:00"
+            },
+            {
+              "section": "BIT1400B",
+              "day": "Mon",
+              "time": "13:00 - 14:30"
+            },
+            {
+              "section": "BIT1400B",
+              "day": "Wed",
+              "time": "13:00 - 14:30"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "BIT1400A1",
+              "day": "Wed",
+              "time": "14:30 - 17:30"
+            },
+            {
+              "section": "BIT1400B1",
+              "day": "Mon",
+              "time": "14:30 - 17:30"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=BIT1400&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM1002",
+      "title": "Reference and Information Services",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Introduction to the theory and techniques needed to conduct reference interviews and interpret reference queries. Students learn to select and use general reference sources such as dictionaries, encyclopedias, directories, bibliographies, periodical indexes, almanacs, and handbooks in print, and electronic formats.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "restricted to students in the B.I.T. degree program",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM1002&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM1002A",
+              "day": "Tue",
+              "time": "12:00 - 14:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM1002A1",
+              "day": "Thu",
+              "time": "12:00 - 14:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM1002&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM1004",
+      "title": "Reader’s Advisory Services",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Students become familiar with fiction and non-fiction materials available to various categories of clients and learn how to market them. In addition, students further develop through various assignments their researching, writing, speaking, listening and communication skills.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "restricted to students in the B.I.T. degree program",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM1004&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM1004A",
+              "day": "Tue",
+              "time": "08:00 - 11:00"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM1004&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM1006",
+      "title": "Subject Analysis and Indexing",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Students learn the basic theory of subject analysis and indexing methods used to provide access to library materials and literature. Practical instruction makes use of thesauri, as well as standard subject heading lists, such as Sears and Library of Congress.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "restricted to students in the B.I.T. degree program",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM1006&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM1006A",
+              "day": "Tue",
+              "time": "14:00 - 16:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM1006A1",
+              "day": "Thu",
+              "time": "15:00 - 17:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM1006&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "BIT2008",
+      "title": "Multimedia Data Management",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Concepts and fundamentals of database systems. Design of relational databases, normalisation, referential integrity, structured query language (SQL), server-side scripting, organisation of multimedia content, dynamic page loading, storage and compression of media, media network considerations, digital watermarking and rights management.",
+      "includes": "Experiential Learning Activity Precludes additional credit for ITEC 2000, IMD 2000 (no longer offered), IRM 2000 (no longer offered).",
+      "prerequisites": "BIT 1400 and IMD 1005 or IRM 1005.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=BIT2008&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "BIT2008A",
+              "day": "Thu",
+              "time": "13:00 - 14:30"
+            },
+            {
+              "section": "BIT2008A",
+              "day": "Tue",
+              "time": "13:00 - 14:30"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "BIT2008A1",
+              "day": "Tue",
+              "time": "14:30 - 16:30"
+            },
+            {
+              "section": "BIT2008A2",
+              "day": "Thu",
+              "time": "14:30 - 16:30"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=BIT2008&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "BIT2400",
+      "title": "Intermediate Programming",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Introduction to object-oriented programming and algorithm design in C++. Topics include code and data encapsulation using classes and objects, inheritance, polymorphism, object-oriented design, data and code abstraction, program efficiency, user interface objects, event-driven systems, and an introduction to linked-lists and searching.",
+      "includes": "Experiential Learning Activity Precludes additional credit for COMP 1006, COMP 1406, ITEC 2400, ITEC 2401.",
+      "prerequisites": "BIT1400. Restricted to students in the B.I.T. degree program.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=BIT2400&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "BIT2400A",
+              "day": "Thu",
+              "time": "10:00 - 11:30"
+            },
+            {
+              "section": "BIT2400A",
+              "day": "Tue",
+              "time": "10:00 - 11:30"
+            },
+            {
+              "section": "BIT2400B",
+              "day": "Thu",
+              "time": "13:00 - 14:30"
+            },
+            {
+              "section": "BIT2400B",
+              "day": "Tue",
+              "time": "13:00 - 14:30"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "BIT2400A1",
+              "day": "Fri",
+              "time": "11:30 - 14:30"
+            },
+            {
+              "section": "BIT2400A2",
+              "day": "Fri",
+              "time": "14:30 - 17:30"
+            },
+            {
+              "section": "BIT2400B1",
+              "day": "Tue",
+              "time": "14:30 - 17:30"
+            },
+            {
+              "section": "BIT2400B2",
+              "day": "Thu",
+              "time": "14:30 - 17:30"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=BIT2400&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "FRENxxxx",
+      "title": "French Language Course",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "An appropriate level of a French language course subject to the student’s current understanding of the French language. FREN subject codes only.",
+      "includes": null,
+      "prerequisites": null,
+      "url": "https://bitdegree.ca/showCourse.php?ID=FRENxxxx&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=FRENxxxx&Program=IRM&Term=Fall"
+        },
+        {
+          "term": "Winter",
+          "lectures": [],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=FRENxxxx&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM2003",
+      "title": "Classification",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "How to interpret and apply Dewey Decimal and Library of Congress Classification systems. Also includes analysis of the subject content of materials, building notation, using tables, shelf-listing techniques and creating unique book numbers.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "IRM 1006.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM2003&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM2003A",
+              "day": "Wed",
+              "time": "08:00 - 10:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM2003A1",
+              "day": "Wed",
+              "time": "10:00 - 11:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM2003&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM2005",
+      "title": "Advanced Cataloguing",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Libraries purchase and provide access to a wide variety of print and electronic resources. Building on work done in IRM 1001, students learn to interpret international cataloguing standards to describe more complex materials. In-class exercises, lectures and practical experience help students apply these cataloguing standards.",
+      "includes": "Experiential Learning Activity Precludes additional credit for IRM 2001.",
+      "prerequisites": "IRM 1007.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM2005&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM2005A",
+              "day": "Mon",
+              "time": "12:00 - 14:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM2005A1",
+              "day": "Mon",
+              "time": "14:00 - 16:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM2005&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "BIT2009",
+      "title": "Statistics for Technology",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "This course covers statistical data analysis with an emphasis on hypothesis testing including parametric tests (e.g., t-tests, ANOVA) and non-parametric tests (e.g., Kruskal-Wallis, Friedman, chi-square), correlation and linear regression. Provides an introduction to probability theory and distributions (e.g. binomial, normal).",
+      "includes": "Experiential Learning Activity Precludes additional credit for BIT 2000, ECON 2210, ENST 2006, GEOG 2006, STAT 2507, STAT 2606, and STAT 3502.",
+      "prerequisites": "Restricted to students in the BIT degree program.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=BIT2009&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "BIT2009A",
+              "day": "Thu",
+              "time": "10:00 - 11:30"
+            },
+            {
+              "section": "BIT2009A",
+              "day": "Tue",
+              "time": "10:00 - 11:30"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "BIT2009A1",
+              "day": "Tue",
+              "time": "12:30 - 13:30"
+            },
+            {
+              "section": "BIT2009A2",
+              "day": "Tue",
+              "time": "13:30 - 14:30"
+            },
+            {
+              "section": "BIT2009A3",
+              "day": "Thu",
+              "time": "12:30 - 13:30"
+            },
+            {
+              "section": "BIT2009A4",
+              "day": "Thu",
+              "time": "13:30 - 14:30"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=BIT2009&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM2002",
+      "title": "Legal and Business Information",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Students develop skills in planning and executing information searches and evaluating print and electronic resources. Students learn to locate information on selected topics, compile subject-specific annotated bibliographies and instruct library clients in the use of specialized materials and databases.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "IRM 1002.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM2002&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM2002A",
+              "day": "Mon",
+              "time": "13:00 - 15:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM2002A1",
+              "day": "Mon",
+              "time": "15:00 - 17:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM2002&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM2004",
+      "title": "Information Management and Digital Preservation",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Essentials of information management in an organization including the life cycle management of files in paper and the electronic environment. This course will also cover contemporary issues in information management and digital preservation.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "IRM 1008.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM2004&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM2004A",
+              "day": "Fri",
+              "time": "08:00 - 10:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM2004A1",
+              "day": "Fri",
+              "time": "10:00 - 11:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM2004&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM2006",
+      "title": "Data Visualization",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Web-based data visualization techniques and systems. Good design practices for visualization, tools for visualization of data from a variety of fields, and programming of interactive web-based visualizations focusing on JavaScript, CSS, and related libraries.",
+      "includes": "Experiential Learning Activity Also listed as ITEC 2100.",
+      "prerequisites": "IRM 1005 and BIT 1400.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM2006&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM2006A",
+              "day": "Thu",
+              "time": "08:30 - 10:00"
+            },
+            {
+              "section": "IRM2006A",
+              "day": "Tue",
+              "time": "08:30 - 10:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM2006A1",
+              "day": "Thu",
+              "time": "10:30 - 12:30"
+            },
+            {
+              "section": "IRM2006A2",
+              "day": "Tue",
+              "time": "12:30 - 14:30"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM2006&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "CCDP3006",
+      "title": "Communication Skills for IRM",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Development of competence in written and oral communication in relation to information resource management. Focus on reports, proposals, technical documentation and other related project documents. Also covers formal and informal oral presentations.",
+      "includes": null,
+      "prerequisites": "restricted to students with second-year standing in the B.I.T. degree program.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=CCDP3006&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=CCDP3006&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM3003",
+      "title": "Legal Issues in Information Resource Management",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "In-depth analysis and assessment of copyright and other forms of intellectual property. Legal issues related to information technology. Topics may include privacy, surveillance and monitoring, access to information, freedom of expression, Charter and human rights issues, and security.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "Restricted to students in the B.I.T. degree program.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM3003&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM3003A",
+              "day": "Thu",
+              "time": "10:00 - 11:30"
+            },
+            {
+              "section": "IRM3003A",
+              "day": "Tue",
+              "time": "10:00 - 11:30"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM3003&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM3006",
+      "title": "Data Analysis and Research Methodology",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Introduction to the logic and design of research. Qualitative and quantitative research methodology with emphasis on the application and interpretation of statistical techniques for data analysis. These may include,but are not limited to,bivariate and multivariate analysis,distribution analysis, visual data analysis, market basket analysis.",
+      "includes": "Experiential Learning Activity Precludes additional credit for IRM 3002 (no longer offered).",
+      "prerequisites": "BIT 2009 or equivalent.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM3006&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM3006A",
+              "day": "Thu",
+              "time": "08:30 - 10:00"
+            },
+            {
+              "section": "IRM3006A",
+              "day": "Tue",
+              "time": "08:30 - 10:00"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM3006&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM3008",
+      "title": "Metadata for IRM",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Students develop an understanding of key metadata schema and apply standards to describe range of digital resources. The metadata schemes include focus on Dublin Core (DC) and MODS with select coverage of specialist schema. Through in-class lectures and hands-on activities, students apply metadata schemes.",
+      "includes": "Experiential Learning Activity Precludes additional credit for IRM 3000 (no longer offered).",
+      "prerequisites": "IRM 2005.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM3008&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM3008A",
+              "day": "Fri",
+              "time": "08:00 - 10:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM3008A1",
+              "day": "Fri",
+              "time": "10:00 - 12:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM3008&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM3001",
+      "title": "Scientific and Medical Information",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Students enhance their knowledge of print and electronic reference sources in science and technology. Students learn to compile specialized subject-specific bibliographies and assignments provide training in the use of science and technology reference sources.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "IRM 2002.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM3001&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM3001A",
+              "day": "Mon",
+              "time": "09:00 - 11:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM3001A1",
+              "day": "Mon",
+              "time": "11:00 - 13:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM3001&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM3004",
+      "title": "Project management",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Identification, selection, initiation, and organization of projects. Risk assessment, budget issues, communication, project scheduling, performance monitoring and control. Emphasis on practical techniques related to the field of information management using case studies.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "third year standing in the Information resource management program.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM3004&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM3004A",
+              "day": "Tue",
+              "time": "12:30 - 14:30"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM3004A1",
+              "day": "Thu",
+              "time": "12:30 - 14:30"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM3004&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM3009",
+      "title": "Information Backup and Recovery",
+      "credits": 0.5,
+      "campus": null,
+      "description": null,
+      "includes": null,
+      "prerequisites": null,
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM3009&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM3009&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "MINOR2",
+      "title": "IRM Minor",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Course to be used towards fulfillment of minor. IRM students are required to incorporate a minor of their choice as part of their program. It is advised that students declare their minor and consult the Undergraduate Calendar and the Department offering the minor for registration in the appropriate courses.",
+      "includes": null,
+      "prerequisites": null,
+      "url": "https://bitdegree.ca/showCourse.php?ID=MINOR2&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=MINOR2&Program=IRM&Term=Winter"
+        },
+        {
+          "term": "Fall",
+          "lectures": [],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=MINOR2&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM4000",
+      "title": "Library Software",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Using skills and knowledge of automated systems already developed in introductory courses, students learn the theory and receive the hands-on practice needed to use library databases. A component on choosing and comparing library software is included.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "Restricted to students in the B.I.T. degree program.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM4000&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM4000A",
+              "day": "Wed",
+              "time": "15:00 - 17:00"
+            }
+          ],
+          "tutorials": [
+            {
+              "section": "IRM4000A1",
+              "day": "Wed",
+              "time": "17:00 - 18:00"
+            }
+          ],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM4000&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM4005",
+      "title": "Introduction to Deep Learning",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Introduction to classification and regression. Optimization, vectorization, gradient descent, cost, loss and activation functions. Introduction and basics to AI, Artificial Neural Networks, forward and backward propagation, Multi Layer Perceptron, and other types of Deep Neural Network models, their applications in multimedia, networks, finance, etc.",
+      "includes": "Experiential Learning Activity Also listed as OSS 4005.",
+      "prerequisites": "Prerequisite(s): BIT 2000 and BIT 2400.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM4005&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM4005A",
+              "day": "Thu",
+              "time": "10:00 - 11:30"
+            },
+            {
+              "section": "IRM4005A",
+              "day": "Tue",
+              "time": "10:00 - 11:30"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM4005&Program=IRM&Term=Fall"
+        }
+      ]
+    },
+    {
+      "code": "IRM4900",
+      "title": "IRM Capstone Project",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Student-initiated project developed in association with a project supervisor and external information resource management advisor. Project is supported by a written report, seminar discussions and final presentation. All proposals must be approved by the IRM Program Project Committee.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "IRM 3004 and fourth year standing in the IRM program.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM4900&Program=IRM&Term=Fall",
+      "offerings": [
+        {
+          "term": "Fall",
+          "lectures": [
+            {
+              "section": "IRM4900A",
+              "day": "Fri",
+              "time": "08:30 - 12:30"
+            },
+            {
+              "section": "IRM4900A",
+              "day": "Mon",
+              "time": "08:30 - 12:30"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM4900&Program=IRM&Term=Fall"
+        },
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM4900A",
+              "day": "Thu",
+              "time": "08:30 - 12:30"
+            },
+            {
+              "section": "IRM4900A",
+              "day": "Tue",
+              "time": "08:30 - 12:30"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM4900&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "BIT2001",
+      "title": "Introduction to Business",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "An overview of the most fundamental business functions. The management of people, human resources, marketing, accounting and finances, business law and operations.",
+      "includes": "Experiential Learning Activity Precludes additional credit for BUSI 1800.",
+      "prerequisites": "restricted to students in the B.I.T. degree program",
+      "url": "https://bitdegree.ca/showCourse.php?ID=BIT2001&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "BIT2001B",
+              "day": "Thu",
+              "time": "14:30 - 17:30"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=BIT2001&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM4001",
+      "title": "Archives and Special Collections",
+      "credits": 0.5,
+      "campus": "Algonquin College",
+      "description": "Principles and methods used by archivists and record managers in organizing their collections for better access and retrieval. Students also learn aspects of physical bibliography, the book trade, preservation and conservation of books and how to exhibit such material.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "Restricted to students in the B.I.T. degree program.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM4001&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM4001A",
+              "day": "Mon",
+              "time": "15:00 - 18:00"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM4001&Program=IRM&Term=Winter"
+        }
+      ]
+    },
+    {
+      "code": "IRM4004",
+      "title": "Applied Machine Learning and Big Data Analytics",
+      "credits": 0.5,
+      "campus": "Carleton University",
+      "description": "Introduction to Machine Learning and Big Data Analytics. Topics include: Association Rule Mining, Classification, Clustering, Linear and Logistic Regression, Distributed File System, Batch and Stream Data Processing, and other related. Applications on other domains such as multimedia, networks, finance, and/or business.",
+      "includes": "Experiential Learning Activity",
+      "prerequisites": "IRM 3006.",
+      "url": "https://bitdegree.ca/showCourse.php?ID=IRM4004&Program=IRM&Term=Winter",
+      "offerings": [
+        {
+          "term": "Winter",
+          "lectures": [
+            {
+              "section": "IRM4004A",
+              "day": "Fri",
+              "time": "08:30 - 10:00"
+            },
+            {
+              "section": "IRM4004A",
+              "day": "Wed",
+              "time": "08:30 - 10:00"
+            }
+          ],
+          "tutorials": [],
+          "url": "https://bitdegree.ca/showCourse.php?ID=IRM4004&Program=IRM&Term=Winter"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Keep line endings identical (LF) for everyone, on every operating system,
+# so files look and diff the same no matter who clones the project.
+* text=auto eol=lf
+
+# Images are binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
